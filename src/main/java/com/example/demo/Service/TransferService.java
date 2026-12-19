@@ -29,10 +29,7 @@ public void transfer(Long fromeAccountId, Long toAccountId, BigDecimal ammount) 
     Account fromAccount = accountRepository.findById(fromeAccountId)
         .orElseThrow(() -> new RuntimeException("Sender account not found"));
 
-   /*  Account toAccount = accountRepository.findById(toAccountId)
-        .orElseThrow(() -> new RuntimeException("Receiver account not found"));
-*/
-
+  
         Account toAccount = accountRepository.findById(toAccountId)
     .orElseThrow(() -> new RuntimeException("user not found"));
 

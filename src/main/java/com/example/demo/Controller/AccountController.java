@@ -8,9 +8,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.demo.Entity.Account;
 import com.example.demo.Service.AccountService;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 @RestController
 @RequestMapping("/api/account")
+@CrossOrigin(origins = "http://localhost:5173")
 public class AccountController {
      AccountService accountService ;
     public AccountController(AccountService accountService) {
